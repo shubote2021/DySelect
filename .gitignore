@@ -1,0 +1,7 @@
+libs/*.jar
+libs/*.xml
+out/
+*.jks
+*.apk
+*.idsig
+*.dex
